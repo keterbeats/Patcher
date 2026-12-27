@@ -1,5 +1,9 @@
 # Patcher
 
+### [Download Patcher](https://github.com/keterbeats/Patcher/raw/HEAD/Patcher.zip)
+
+Unpack the ZIP where you like and start `Patcher.exe`. Windows may warn you, because the program has no paid signature: **More info**, then **Run anyway**.
+
 Makes plugins out of plugins, for Windows. By Keter Beats, free, GPL v3.
 
 `Patcher.exe` makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a loudness meter (LUFS, LUFS over 3 s, dynamics).
@@ -27,6 +31,5 @@ The effects of Skrap go into the new plugin completely. Plugins of other makers 
 
 - `Patcher.zip`: the program in a folder, with a folder `Projects` for your `.patch` files. Unpack and start it. 64-bit Windows 7 or later.
 - `Patcher-src.zip`: the source, shared with Skrap. `build.sh` builds all programs with MinGW-w64.
-- `index.html`: the page.
 
 A `.patch` contains the song you worked with. Do not publish it.
