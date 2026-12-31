@@ -6,25 +6,59 @@ Unpack the ZIP where you like and start `Patcher.exe`. Windows may warn you, bec
 
 Makes plugins out of plugins, for Windows. By Keter Beats, free, GPL v3.
 
-`Patcher.exe` makes plugins out of plugins: a chain of up to six, with your settings, behind one to four knobs, with a loudness meter (LUFS, LUFS over 3 s, dynamics).
+`Patcher.exe` makes plugins out of plugins: a chain of up to six, with your settings, behind knobs of your own. Any picture can become its face, with moving knobs, faders, buttons and meters.
 
 1. Drop a song into it, so that you hear what you do. Add plugins on the left, from top to bottom, and set them up in their own windows.
 2. Click **Make a plugin**. Give it a name and a colour.
-3. **Add a control to the knob**, then move a control in the window of a plugin: from where it should be at 0 % to where it should be at 100 %. As many controls as you like. **Add wet / dry** blends the whole chain. **Add a knob** makes another one, up to four. **Meter** chooses what the plugin shows below its knobs: loudness or gain reduction. For plugins of other makers without a snapshot the reduction is read off the sound, so it carries a ~.
-4. **Save as VST3** for any 64-bit program, or **Put into Skrap or Esmera**: the plugin goes into the folder `Plugins` next to that program and is in its list at once.
+3. **Add a control to the knob**, then move a control in the window of a plugin: from where it should be at 0 % to where it should be at 100 %. As many controls as you like. **Add wet / dry** blends the whole chain. **Add a knob** makes another one, up to 32.
+4. If you like, **Make the face from a picture** (see below).
+5. **Save as VST3**. If there is a snapshot, the snapshot is what gets saved. Saved into the folder `Plugins` next to Skrap, Esmera or Krumb, it is in their list at once.
 
 The effects of Skrap go into the new plugin completely. Plugins of other makers do not: the new one starts them, so they must be installed, with their licence, on every computer it is used on. Without them it lets the sound through and says what is missing. A right-click on the face opens their windows.
 
+## A picture as the face
+
+1. **Load a picture**, or drop one into the window: PNG or JPG, straight from the front. Painted, generated, or a photo of a sketch.
+2. **Add controls** lists every control in the chain. Click the ones that should come out, or move one in the window of its plugin and the list jumps to it. Up to 32.
+3. **Add an element**, say whether it is a **Knob**, a **Fader** or a **Button** and which control it moves, then pull its frame over the drawing. The corners change its size, the arrow keys move it by a hair, Delete removes it.
+   - Knob: turn the orange dot to where the drawn pointer looks.
+   - Fader: blue is the whole way, orange is the cap that is dragged. What lies under the cap is filled in from the slot beside it.
+   - Button: a click switches it on and it becomes brighter. A control with several positions goes to the next one.
+4. Meters are elements too, and stand on top of the picture: **LUFS** (loudness), **Gain red.** (gain reduction) and **Level** (peak level in dB). Add as many as you like.
+   - **and it listens to**: gain reduction comes from the whole chain or from one plugin in it, as in a channel strip. A level meter can listen to the input, the output, or behind any plugin.
+   - **and it looks like**: plain, needle and round in cream or black, lamps, LED bar, digits.
+   - For plugins of other makers without a snapshot the reduction is read off the sound, so it carries a ~.
+5. **Try it** shows how it will work. **Window** sets the size of the plugin.
+
+To see more, turn the mouse wheel over the picture: it zooms in up to 16 times. Pull an empty place to move the picture, **Fit** shows all of it again. Hold **Alt** and everything goes ten times finer: pulling a frame or a corner, and the arrow keys. Alt and the wheel make the chosen element larger or smaller by half a percent.
+
+## The microphone
+
+**Hear me** sends the microphone through the chain, live, without recording. A song plays beside it, untouched. While a snapshot is taken the microphone waits. Use headphones.
+
 ## Snapshots
 
-**Take a snapshot** makes a plugin that needs none of them. Patcher plays noise and your song through the chain at five places of the knob and then turns a model of its own (a measured filter, four bands of dynamics, a compressor, a soft clipper and a limiter) until both say the same. No code of the other plugin is read or copied. With one knob it takes some minutes. Several knobs are measured in all their combinations (two knobs: 16 places, three: 27, four: 81), because one often changes what the other does, and that can take from ten minutes to hours, depending on the computer. Then **Original** and **Snapshot** compare the two by ear, and what is chosen there is what gets saved.
+**Take a snapshot** makes a plugin that needs none of the others. No code of the other plugin is read or copied. Patcher asks what the plugin does, and rebuilds it with its own maths:
+
+- **Tone and loudness**: EQ, compressor, limiter, saturator. Patcher plays noise and your song through it and then turns a model of its own (a measured filter, four bands of dynamics, a compressor, a soft clipper and a limiter) until both say the same.
+- **Space and movement**: reverb, delay, stereo, chorus, panner. A click goes through and the answer is kept, up to 12 seconds, less with several controls. A chorus or a panner is kept as a loop of its movement. Random movement, and movement inside a long reverb, stands still. A control for a delay time does not glide, the echoes fade over.
+- **Pitch**: Auto-Tune and the like. Patcher sings notes into it, finds out which ones it lets stand, how fast it pulls and what it does to vibrato, and sets its own corrector to match.
+
+There are two ways to take one:
+
+- **Every plugin by itself, up to 32 controls each.** Each plugin in the chain is measured alone, and Patcher finds out which of the three kinds it is. It looks which controls change what others do (the frequency, gain and Q of one band, for example), measures those together and the rest apart. So 20 controls do not take a million places. The chain may mix kinds: a tuner, a compressor and a reverb are three snapshots in one plugin. Your controls stay where they were.
+- **The whole chain at once, as one thing.** For at most four knobs, and one kind for the whole chain. All combinations are measured. Afterwards the knobs stand at 0 %: turn them to where the plugin should start.
+
+How long it takes: equalizers, reverbs and delays take seconds to a minute. A compressor or anything else that reacts to loudness takes minutes. A test strip with 21 controls (five EQ bands, low cut, compressor, output) took 18 minutes on two slow cores. A tuner takes some minutes.
+
+You go on hearing the original; **Original** and **Snapshot** compare the two by ear. **Save as VST3** always writes the snapshot, and the X beside them throws it away.
 
 - The numbers say how far the snapshot is from the original, measured on a part of the song the model was not fitted to. -30 dB is close, -20 dB can be heard.
-- With one knob there is a number for 0, 25, 50, 75 and 100 % as well, so you see where it is weaker. That is mostly the loud end.
+- With one knob there is a number for 0, 25, 50, 75 and 100 % as well, so you see where it is weaker. That is mostly the loud end. With many controls the number comes from settings far from yours, with every control turned at once. Near your own setting it is much closer.
 - If the original never passes a certain peak, the snapshot does not either.
-- Equalizers, clippers, limiters, compressors, de-essers, saturators, multiband compressors with up to four bands and width come out well. With more bands than four it is only roughly right. Reverb, echo, chorus, pitch and everything that moves by itself does not.
+- Equalizers, clippers, limiters, compressors, de-essers, saturators, multiband compressors with up to four bands and width come out well. With more bands than four it is only roughly right.
 - Use a full mix with loud and quiet places, at the level the plugin will get later.
-- For Skrap it becomes a folder with a 64-bit and a 32-bit plugin inside, so it works in Skrap32 too.
+- In the save window, **VST3, 64-bit and 32-bit** writes a folder with both plugins inside, so a snapshot works in 32-bit programs like Skrap32 too.
 - Some licences forbid taking a plugin apart. Read the one of your plugin before you give a snapshot to others.
 
 **Save** keeps the chain as a `.patch`. The same name made again replaces the old plugin in all projects.
