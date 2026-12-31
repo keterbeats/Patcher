@@ -2,7 +2,7 @@
 
 ### [Download Patcher](https://github.com/keterbeats/Patcher/raw/HEAD/Patcher.zip)
 
-Unpack the ZIP where you like and start `Patcher.exe`. Windows may warn you, because the program has no paid signature: **More info**, then **Run anyway**.
+Unpack the ZIP where you like and start `Patcher.exe`. Windows may warn you, because the program has no paid signature: **More info**, then **Run anyway**. If no shortcut on the desktop leads to it, Patcher makes one when it starts.
 
 Makes plugins out of plugins, for Windows. By Keter Beats, free, GPL v3.
 
@@ -14,7 +14,23 @@ Makes plugins out of plugins, for Windows. By Keter Beats, free, GPL v3.
 4. If you like, **Make the face from a picture** (see below).
 5. **Save as VST3**. If there is a snapshot, the snapshot is what gets saved. Saved into the folder `Plugins` next to Skrap, Esmera or Krumb, it is in their list at once.
 
-The effects of Skrap go into the new plugin completely. Plugins of other makers do not: the new one starts them, so they must be installed, with their licence, on every computer it is used on. Without them it lets the sound through and says what is missing. A right-click on the face opens their windows.
+The built-in effects go into the new plugin completely. Plugins of other makers do not: the new one starts them, so they must be installed, with their licence, on every computer it is used on. Without them it lets the sound through and says what is missing. A right-click on the face opens their windows.
+
+## The built-in effects
+
+Fifteen effects need no plugin of anybody else, the ones of Skrap and Esmera: **Compressor**, **Limiter**, **De-esser**, **Parametric EQ**, **LUFS Meter**, **Gate / Expander**, **Reverb**, **Delay**, **Stereo Widener**, **Denoiser**, **Channel EQ**, **Low / High Cut**, **Live Tuner**, **Space** and **Stereo FX**. A plugin made only of them runs on any computer, sounds exactly like the chain and needs no snapshot. Delay and Space follow the tempo of the DAW. The Recorder of Esmera and the sidechain inputs are not here.
+
+## First the layout, then the picture
+
+You can arrange the controls before there is a picture, and have the picture made to fit.
+
+1. On the page of the picture, click **Start with an empty panel**, then **Add controls**. They are laid out on it as plain knobs and buttons.
+2. Type the size of the window at the bottom left, width and height. Pull everything where it belongs, make it a knob, a fader or a button, and add meters.
+3. **Starts at** sets where a control stands when the plugin is opened. The pointers are drawn there.
+4. **Save prompt** writes an `.md` file with everything a painter or a picture generator has to know: the size of the window, the place and size of every knob, fader, button and name, the angle of each pointer, the numbers of the scales, and the places that must stay empty for meters. Next to it lies the same layout as a PNG. Write the style you want into the first lines and hand both over.
+5. **Load its picture** puts the finished picture under the layout. A generator is rarely exact, so look at the frames before you save.
+
+The plain panel works as it is, too. **Save prompt** is also there when you already have a picture.
 
 ## A picture as the face
 
@@ -28,7 +44,7 @@ The effects of Skrap go into the new plugin completely. Plugins of other makers 
    - **and it listens to**: gain reduction comes from the whole chain or from one plugin in it, as in a channel strip. A level meter can listen to the input, the output, or behind any plugin.
    - **and it looks like**: plain, needle and round in cream or black, lamps, LED bar, digits.
    - For plugins of other makers without a snapshot the reduction is read off the sound, so it carries a ~.
-5. **Try it** shows how it will work. **Window** sets the size of the plugin.
+5. **Try it** shows how it will work. **Window** sets the size of the plugin: pull the slider, or type the width or the height. A picture keeps its shape, so one side takes the other along. On an empty panel both are free.
 
 To see more, turn the mouse wheel over the picture: it zooms in up to 16 times. Pull an empty place to move the picture, **Fit** shows all of it again. Hold **Alt** and everything goes ten times finer: pulling a frame or a corner, and the arrow keys. Alt and the wheel make the chosen element larger or smaller by half a percent.
 
