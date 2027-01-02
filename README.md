@@ -53,7 +53,7 @@ To see more, turn the mouse wheel over the picture: it zooms in up to 16 times. 
 
 ### Several at once
 
-Hold **Shift** and click the elements one after another, or hold **Shift** and pull an area over them. The first one, in orange, is the model.
+Hold **Shift** and click the elements one after another, or hold **Shift** and pull an area over them: whatever it touches is chosen. The area may begin on an element too. The first one, in orange, is the model.
 
 - **Align** sees by itself whether they stand in a row, in a column or in both, puts them on one line and gives them the size of the first one. Knobs take the size from a knob, faders from a fader.
 - **Equal gaps** spreads them evenly between the two outer ones.
