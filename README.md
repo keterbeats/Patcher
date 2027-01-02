@@ -27,8 +27,9 @@ You can arrange the controls before there is a picture, and have the picture mad
 1. On the page of the picture, click **Start with an empty panel**, then **Add controls**. They are laid out on it as plain knobs and buttons.
 2. Type the size of the window at the bottom left, width and height. Pull everything where it belongs, make it a knob, a fader or a button, and add meters.
 3. **Starts at** sets where a control stands when the plugin is opened. The pointers are drawn there.
-4. **Save prompt** writes an `.md` file with everything a painter or a picture generator has to know: the size of the window, the place and size of every knob, fader, button and name, the angle of each pointer, the numbers of the scales, and the places that must stay empty for meters. Next to it lies the same layout as a PNG. Write the style you want into the first lines and hand both over.
-5. **Load its picture** puts the finished picture under the layout. A generator is rarely exact, so look at the frames before you save.
+4. **Save prompt** writes an `.md` file with everything a painter or a picture generator has to know: the size of the window, the place and size of every knob, fader, button and name, the angle of each pointer, the numbers of the scales, and the plates, lamps and words of the meters. Next to it lie the layouts as PNG. Write the style you want into the first lines and hand everything over.
+5. With meters the prompt asks for two pictures: the panel, and the frames with the glass. Ask for the second one in the same chat, with the first one attached.
+6. **Load its picture** puts the panel under the layout, **+ Frames, glass** puts the other one on top. A generator is rarely exact, so look at the frames before you save.
 
 The plain panel works as it is, too. **Save prompt** is also there when you already have a picture.
 
@@ -40,13 +41,24 @@ The plain panel works as it is, too. **Save prompt** is also there when you alre
    - Knob: turn the orange dot to where the drawn pointer looks.
    - Fader: blue is the whole way, orange is the cap that is dragged. What lies under the cap is filled in from the slot beside it.
    - Button: a click switches it on and it becomes brighter. A control with several positions goes to the next one.
-4. Meters are elements too, and stand on top of the picture: **LUFS** (loudness), **Gain red.** (gain reduction) and **Level** (peak level in dB). Add as many as you like.
+4. Meters are elements too: **LUFS** (loudness), **Gain red.** (gain reduction) and **Level** (peak level in dB). Add as many as you like.
+   - Patcher draws only what moves and what is read: needle, marks, numbers, lit lamps, bars. The dial plate and its words come from the picture.
    - **and it listens to**: gain reduction comes from the whole chain or from one plugin in it, as in a channel strip. A level meter can listen to the input, the output, or behind any plugin.
-   - **and it looks like**: plain, needle and round in cream or black, lamps, LED bar, digits.
+   - **and it looks like**: plain, needle and round with dark or light ink, lamps, LED bar, digits. Dark ink is for a bright plate.
    - For plugins of other makers without a snapshot the reduction is read off the sound, so it carries a ~.
 5. **Try it** shows how it will work. **Window** sets the size of the plugin: pull the slider, or type the width or the height. A picture keeps its shape, so one side takes the other along. On an empty panel both are free.
 
 To see more, turn the mouse wheel over the picture: it zooms in up to 16 times. Pull an empty place to move the picture, **Fit** shows all of it again. Hold **Alt** and everything goes ten times finer: pulling a frame or a corner, and the arrow keys. Alt and the wheel make the chosen element larger or smaller by half a percent.
+
+### Frames and glass
+
+A second picture can lie on top of the needles, like the frame and the glass of a real meter: panel, needle, glass. Click **+ Frames, glass**, or drop it into the window. Its background is removed by itself:
+
+- A PNG with real transparency is taken as it is.
+- One bright colour, best pure green `#00FF00`, is taken out. Pale streaks on the green become half transparent glass. So nothing in the frames may be green.
+- Plain white, grey or black, and a painted chequered pattern, work for frames, but not for glass.
+
+It covers the whole panel. If it is a little off, click **Frames, glass** and pull it or its corners, with Alt ten times finer. **Whole panel** puts it back.
 
 ## The microphone
 
